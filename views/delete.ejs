@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Delete File</title>
+  </head>
+  <body>
+    <div class="min-h-screen w-full text-white p-10 bg-red-500">
+      <a
+        class="block text-xl text-blue-300 mb-5 hover:underline"
+        href="/"
+        >Go Back Home</a
+      >
+      <input
+        class="w-1/5 px-5 py-3 border-2 outline-none text-xl font-bold rounded"
+        type="text"
+        value="<%=fileName %>"
+        readonly
+      />
+      <form action="/finalDelete/<%=fileName%>" method="post" class="py-10">
+        <p class="text-xl text-green-200"><%=data%></p>
+
+        <input
+          class="cursor-pointer active:scale-95 bg-blue-700 text-white font-bold px-6 py-3 rounded w-[10%] mt-10"
+          type="submit"
+          value="Confirm delete"
+        />
+      </form>
+    </div>
+  </body>
+</html>
